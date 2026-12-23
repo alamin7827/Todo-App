@@ -33,19 +33,13 @@ input_form.addEventListener("submit", (e) => {
             return todo;
         })
         localStorage.setItem("todos", JSON.stringify(todos))
-        // editTodoId = null;
-        // task.value = "";
-        // form_btn.textContent = "Add";
-        // form_btn.className = " rounded-md border py-2 px-4 bg-[#513aeb] hover:bg-[#432DD7] text-white"
-        // cancelBtn.classList.add("hidden");
-
+        
     }
 
     else {
         let newTodo = { id: Date.now(), text: taskValue, isCompleted: false }
         todos.push(newTodo);
         localStorage.setItem("todos", JSON.stringify(todos));
-        // task.value = "";
 
     }
 
@@ -65,8 +59,6 @@ function cancelEdit() {
 cancelBtn.addEventListener("click",(e)=>{
     cancelEdit();
 })
-
-
 
 function renderTodo() {
     task_list.innerHTML = "";
@@ -148,13 +140,16 @@ function deleteTodo(id) {
 
 function startEdit(id) {
     editTodoId = id;
-    let currTodo = todos.find((todo) => {
-        if (todo.id === Number(id)) {
-            return todo;
+    // let currTodo = todos.find((todo) => {
+    //     if (todo.id === Number(id)) {
+    //         return todo;
 
-        }
+    //     }
 
-    })
+    // })
+
+    let currTodo = todos.find((todo) => todo.id === Number(id));
+    
 
     task.value = currTodo.text;
     form_btn.textContent = "Update";
