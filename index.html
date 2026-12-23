@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+
+</head>
+
+<body class="bg-slate-200  pt-5 
+">
+
+    <div class=" mx-auto bg-white max-w-sm rounded-xl">
+        <div class="bg-[#4F39F6] p-4 text-white rounded-t-xl">
+           <h1 class="text-2xl font-bold"> Todo App</h1>
+            <p>Manage Your Daily Tasks</p>
+
+        </div>
+        
+        <div class="p-5">
+            <form id="input-form" class="flex flex-col mb-6">
+
+                <div class=" flex gap-5 mb-1 ">
+                    <input type="text" id="task" placeholder="Enter task description..."
+                        class="border border-slate-300 rounded-md text-sm p-2 flex-1 focus : outline-blue-600 ">
+                    <button id="form_btn" type="submit"
+                        class=" rounded-md border py-2 px-4 bg-[#513aeb] hover:bg-[#432DD7] text-white">Add</button>
+
+                </div>
+                    <button type="button" id="cancel-btn"
+                    class="hidden self-end text-xs text-slate-500 hover:text-slate-700 underline cursor-pointer">
+                    Cancel Editing
+                </button>
+
+            </form>
+        </div>
+
+        <div class="flex justify-between mx-5 border-b border-slate-300 pb-1 text-xs text-slate-500 font-semibold ">
+            <p id="task_count">TASKS (1)</p>
+            <P id="complete_count" class="text-green-600">COMPLETED: 1</P>
+        </div>
+
+        <ul id="task-list" class="pb-6">
+            <!-- <li class="flex items-center justify-between mx-5 text-sm border border-slate-300 p-3 m-4 rounded-md">
+                <div class="">
+                    <input id="checkbox" type="checkbox">
+                    <label for="checkbox" class="pl-1"> Go to gym</label>
+                </div>
+                <div>
+                    <button class="pr-2">Edit</button>
+                    <button>Delete</button>
+                </div>
+            </li> -->
+
+        </ul>
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
